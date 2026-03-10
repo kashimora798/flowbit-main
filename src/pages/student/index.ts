@@ -1,0 +1,12 @@
+export { default as StudentDashboard } from './StudentDashboard';
+export { default as StudentAttendance } from './StudentAttendance';
+export { default as StudentResults } from './StudentResults';
+export { default as StudentFees } from './StudentFees';
+export { default as StudentTimetable } from './StudentTimetable';
+export { default as StudentProfile } from './StudentProfile';
+export { default as StudentLMS } from './StudentLMS';
+export { default as StudentOnlineExams } from './StudentOnlineExams';
+export { default as StudentExamResults } from './StudentExamResults';
+export { default as StudentMockTests } from './StudentMockTests';
+export { default as StudentPractice } from './StudentPractice';
+export { default as StudentForums } from './StudentForums';

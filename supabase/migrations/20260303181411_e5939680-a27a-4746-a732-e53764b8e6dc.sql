@@ -1,0 +1,2 @@
+ALTER TABLE fee_installments ADD COLUMN IF NOT EXISTS paid_amount numeric DEFAULT 0;
+UPDATE fee_installments SET paid_amount = amount WHERE status = 'paid' AND (paid_amount IS NULL OR paid_amount = 0);

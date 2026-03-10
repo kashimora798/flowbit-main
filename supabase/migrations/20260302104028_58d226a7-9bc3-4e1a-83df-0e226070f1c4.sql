@@ -1,0 +1,1 @@
+CREATE POLICY "Public can view active courses" ON public.courses FOR SELECT TO anon USING (is_active = true);

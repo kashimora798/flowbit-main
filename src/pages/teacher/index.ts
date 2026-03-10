@@ -1,0 +1,9 @@
+export { default as TeacherDashboard } from './TeacherDashboard';
+export { default as TeacherAttendance } from './TeacherAttendance';
+export { default as TeacherTests } from './TeacherTests';
+export { default as TeacherStudents } from './TeacherStudents';
+export { default as TeacherOnlineExams } from './TeacherOnlineExams';
+export { default as TeacherQuestionBank } from './TeacherQuestionBank';
+export { default as TeacherLMS } from './TeacherLMS';
+export { default as TeacherMockTests } from './TeacherMockTests';
+export { default as TeacherTimetable } from './TeacherTimetable';

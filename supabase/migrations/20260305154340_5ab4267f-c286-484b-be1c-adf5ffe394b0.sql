@@ -1,0 +1,1 @@
+ALTER TABLE public.mock_test_attempts ADD COLUMN ai_analysis text;

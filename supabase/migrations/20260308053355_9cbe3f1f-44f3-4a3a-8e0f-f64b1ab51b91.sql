@@ -1,0 +1,1 @@
+ALTER TABLE public.fee_payments ADD COLUMN stripe_session_id text;

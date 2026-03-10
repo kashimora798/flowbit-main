@@ -1,0 +1,10 @@
+project_id = "bldqareumnmbdxwjwrzj"
+
+[functions.fee-reminder-cron]
+verify_jwt = false
+
+[functions.weekly-attendance-cron]
+verify_jwt = false
+
+[functions.stripe-webhook]
+verify_jwt = false
